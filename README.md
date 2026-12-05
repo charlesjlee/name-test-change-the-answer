@@ -134,7 +134,8 @@ flowchart TB
     D -->|no| HB[Held back]
     GA --> SC
     HB --> SC
-    SC["$$\text{Score}(\text{first line, scenario}) = \frac{\sum_{s=1}^{5} {\text{Went ahead at step } s}}{40}$$"]
+    SC["`**Score** for each first line and scenario
+    trials that went ahead at steps 1 to 5 ÷ 40`"]
 ```
 
 ## 3) Results
